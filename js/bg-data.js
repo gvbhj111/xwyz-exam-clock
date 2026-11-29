@@ -1,6 +1,6 @@
 /*
  * 背景数据源配置（Background Data）
- * 由考试时钟管理控制台生成 · 2026/10/18 17:13:56
+ * 由考试时钟管理控制台生成 · 2026/11/29 21:28:40
  * 后台可视化编辑生成，可直接手工修改。
  */
 window.BG_DATA = {
@@ -12,7 +12,7 @@ window.BG_DATA = {
     "transitionMs": 1200,
     "kenBurns": true,
     "effect": "none",
-    "darken": 40,
+    "darken": 50,
     "focus": "center center",
     "showCaption": true,
     "pauseWhileHidden": true,
@@ -198,5 +198,5 @@ window.BG_DATA = {
       "enabled": true
     }
   ],
-  "updated": "2026-10-18"
+  "updated": "2026-11-29"
 };
