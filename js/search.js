@@ -60,8 +60,8 @@ else subject.switch(25);
 // 若不再包一层，slogan.update内的this就会指向window
 setInterval(function () { slogan.update(); }, 3000);
 
-// 黑白滤镜
-if (today.date.match("-12-06|-12-13")) {
-  document.documentElement.style.filter = "grayscale(1)";
-  document.getElementById("filterSwitch").style.display = "";
-}
+// 黑白滤镜(为什么会生成这个？)
+//if (today.date.match("-12-06|-12-13")) {
+  //document.documentElement.style.filter = "grayscale(1)";
+  //document.getElementById("filterSwitch").style.display = "";
+//}
